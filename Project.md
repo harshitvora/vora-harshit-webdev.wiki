@@ -10,6 +10,7 @@ Solution:
 
 
 **End user-**
+
 Goals:
 * Search for places and events around him
 * Rate and review places
@@ -28,6 +29,7 @@ Relation with domain objects:
 
 
 **Place manager-**
+
 Goals:
 * Update place information
 * Reply back to user reviews
