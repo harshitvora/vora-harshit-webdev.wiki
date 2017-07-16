@@ -8,6 +8,10 @@
 ## Human users:
 **Admin-**
 
+Goals:
+Relation with users:
+Relation with domain objects:
+
 
 **End user-**
 
@@ -18,7 +22,7 @@ Goals:
 * Check in at place
 * invite friends to place/event
 
-Relations with users:
+Relation with users:
 * Follow other users
 * Upvote / downvote reviews of other users
 
