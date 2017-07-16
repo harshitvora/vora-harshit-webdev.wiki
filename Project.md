@@ -15,6 +15,7 @@ Relation with users:
 Relation with domain objects:
 
 
+
 **End user-**
 
 Goals:
@@ -34,6 +35,7 @@ Relation with domain objects:
 * Rate and review place
 
 
+
 **Place manager-**
 
 Goals:
@@ -48,6 +50,7 @@ Relation with users:
 Relation with domain objects:
 * Update information about place/event
 * Upload pictures of place/event
+
 
 
 **Anonymous user:**
