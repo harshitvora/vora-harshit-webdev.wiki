@@ -9,7 +9,9 @@
 **Admin-**
 
 Goals:
+
 Relation with users:
+
 Relation with domain objects:
 
 
