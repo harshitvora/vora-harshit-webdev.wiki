@@ -9,11 +9,18 @@
 **Admin-**
 
 Goals:
+* Update / Delete users
+* Update / Delete places
+* Update / Delete reviews
 
 Relation with users:
+* View user information
+* Update / Delete users
+* Update / Delete user reviews
 
 Relation with domain objects:
-
+* Update / Delete user profiles
+* Update / Delete place or event information
 
 
 **End user-**
