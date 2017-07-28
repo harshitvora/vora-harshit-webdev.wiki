@@ -1,3 +1,3 @@
 Class diagram
 
-![](https://github.com/harshitvora/vora-harshit-webdev/blob/master/Class%20Diagram.jpeg)
+![](https://github.com/harshitvora/vora-harshit-webdev/blob/master/Project%20Class%20Diagram.jpeg)
