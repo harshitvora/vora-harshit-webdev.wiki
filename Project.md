@@ -12,7 +12,7 @@ This project is a platform for users to search for interesting places or events 
 
 Goals:
 * Update / Delete users
-* Update / Delete places
+* Update / Delete venues
 * Update / Delete reviews
 
 Relation with users:
@@ -22,53 +22,53 @@ Relation with users:
 
 Relation with domain objects:
 * Update / Delete user profiles
-* Update / Delete place or event information
+* Update / Delete venue or event information
 
 
 **End user-**
 
 Goals:
-* Search for places and events around him
-* Rate and review places
+* Search for venues and events around him
+* Rate and review venues
 * Follow other users
-* Check in at place
-* invite friends to place/event
+* Check in at venue
+* invite friends to venue/event
 
 Relation with users:
 * Follow other users
 * Upvote / downvote reviews of other users
 
 Relation with domain objects:
-* Search for place or event
-* Check in at place or event
-* Rate and review place
+* Search for venue or event
+* Check in at venue or event
+* Rate and review venue
 
 
 
 **Place manager-**
 
 Goals:
-* Update place information
+* Update venue information
 * Reply back to user reviews
-* Post pictures of place/event
+* Post pictures of venue/event
 
 Relation with users:
 * Upvote / downvote reviews of other users
 * Reply back to user reviews
 
 Relation with domain objects:
-* Update information about place/event
-* Upload pictures of place/event
+* Update information about venue/event
+* Upload pictures of venue/event
 
 
 
 **Anonymous user:**
-Anonymous user can search for places / events around them
+Anonymous user can search for venues/ events around them
 
 
 ## Domain objects:
-**Place-**
-* Users can check in at place
+**Venue-**
+* Users can check in at venue
 * Place can be rated and reviewed by many users
 
 **Event-**
@@ -76,6 +76,6 @@ Anonymous user can search for places / events around them
 * Event can be rated and reviewed by many users
 
 **User-**
-* User can check in at place / event
-* User can rate / review many places / events
+* User can check in at venue/ event
+* User can rate / review many venue/ events
 * User can follow and invite other users
