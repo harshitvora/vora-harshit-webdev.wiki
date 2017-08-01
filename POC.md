@@ -1,6 +1,9 @@
-Proof of concept:
-
+**Proof of concept:**
 [POC](https://vora-harshit-webdev.herokuapp.com/project/index.html#!/poc)
+
+
+***
+
 
 **Search page:**  
 * Experiment 1:  
