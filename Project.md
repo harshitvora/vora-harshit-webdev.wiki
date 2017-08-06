@@ -75,7 +75,12 @@ Anonymous user can search for venues/ events around them
 * Users can check in at event
 * Event can be rated and reviewed by many users
 
-**User-**
+**Reviews-**
+* User can review and rate venue/ events
+* Venue manager can delete reviews and reply to them
+* Venue manager can feature reviews
+
+**User profile-**
 * User can check in at venue/ event
 * User can rate / review many venue/ events
 * User can follow and invite other users
