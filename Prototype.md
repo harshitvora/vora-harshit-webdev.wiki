@@ -1,7 +1,9 @@
 Project URL: https://webdev-checkedin.herokuapp.com/
 
 User to user relation:
+
 User can follow another user.
+
 To test this:
 1. Login as alice
 2. Click "following button" to see followers
@@ -10,7 +12,9 @@ To test this:
 5. Navigate back to own profile to see list of followers
 
 User to domain relation:
+
 User can bookmark a venue.
+
 To test this:
 1. Login as alice
 2. Go to homepage and click on "Search for place" link
